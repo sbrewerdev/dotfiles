@@ -4,13 +4,14 @@ if vim.g.vscode then
     return
 end
 
+vim.opt.messagesopt:append("maxheight:50")
+
 require("vim._core.ui2").enable({
     enable = true,
     msg = {
-        target = "cmd",
+        targets = "cmd",
         pager = { height = 0.5 },
         dialog = { height = 0.5 },
-        cmd = { height = 0.5 },
         msg = { height = 0.5 },
     }
 })

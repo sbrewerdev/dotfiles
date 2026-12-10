@@ -6,3 +6,6 @@ export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 
 # WezTerm configuration
 export WEZTERM_CONFIG_FILE="$HOME/.config/wezterm/wezterm.lua"
+
+# Disable .NET CLI telemetry
+export DOTNET_CLI_TELEMETRY_OPTOUT="1"

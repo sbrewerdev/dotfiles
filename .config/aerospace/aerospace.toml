@@ -109,6 +109,11 @@ on-window-detected = [
     },
 
     {
+        if = 'test %{app-bundle-id} = com.superlogical.rex',
+        run = 'move-node-to-workspace T',
+    },
+
+    {
         if = 'test %{app-bundle-id} = com.github.wez.wezterm',
         run = 'move-node-to-workspace T',
     },
